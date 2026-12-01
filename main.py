@@ -1,5 +1,5 @@
 """
-main.py  (Persona 3)
+main.py  
 
 Punto de entrada del proyecto: integración numérica con polinomios de Lagrange.
 

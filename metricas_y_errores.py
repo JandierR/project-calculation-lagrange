@@ -1,5 +1,5 @@
 """
-metricas_y_errores.py  (Persona 2)
+metricas_y_errores.py  
 
 Funciones para:
   - Calcular el error absoluto y el error relativo (%) respecto al valor exacto.

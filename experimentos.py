@@ -1,5 +1,5 @@
 """
-experimentos.py  (Persona 3)
+experimentos.py  
 
 Automatiza los experimentos del proyecto:
   - Define las funciones de prueba f(x), sus límites [a, b] y el valor exacto
